@@ -1,13 +1,14 @@
 <h1 align="center">Hi 👋, I'm Pritam Prakash Mishra</h1>
 <h3 align="center">A passionate fullstack developer from India</h3>
 
-- 🌱 I’m currently learning **Data Structure & Algorithm**
+- 🌱 I’m currently learning **Machine Learning**
 
 - 👨‍💻 All of my projects are available at [portfolio](https://pritamprakashmishra.vercel.app/)
 
-- 📫 How to reach me ? **genoscyber2@gmail.com**
+- 📫 How to reach me ? **pritamprakash690@gmail.com**
 
-- 📄 Know about my experiences [My_Resume](https://github.com/user-attachments/files/32646788/Pritam_Prakash_Mishra_Resume.pdf)
+- 📄 Know about my experiences [My_Resume](https://github.com/user-attachments/files/36388702/Pritam_Prakash_Mishra_Software_Developer_Resume.pdf)
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
